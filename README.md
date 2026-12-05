@@ -17,4 +17,3 @@ I'm a third-year Computer Engineering student at Ankara University. I build Pyth
 
 - [**Olympic Medal Prediction**](https://github.com/erengnnr/From-Raw-Olympic-Data-to-Medal-Prediction) — A machine learning project that uses 271,000+ athlete-event records to predict medal outcomes and compares logistic regression, decision trees, and random forests.
 - [**Reels Recommendation Engine**](https://github.com/erengnnr/VIDEO-REELS-RECOMMENDATION-ENGINE) — A Flask and MySQL prototype that uses video categories and user interactions to personalize a short-video feed.
-- [**Android Checklist**](https://github.com/erengnnr/My-First-App-Reportable-Checklist) — A mobile checklist built with Kotlin and Jetpack Compose.
